@@ -1,0 +1,59 @@
+# Analyse des Dezentralen Messenger-Projekts
+
+## 1. Ursprüngliche Anforderungen des Projekts
+
+Das Projekt "Dezentraler Messenger" wurde mit folgenden Anforderungen konzipiert:
+
+- Entwicklung einer dezentralen Messaging-Anwendung auf Basis der Blockchain-Technologie
+- Implementierung eines sicheren Nachrichtenaustauschs zwischen Ethereum-Adressen
+- End-to-End-Verschlüsselung der Nachrichten für Privatsphäre und Sicherheit
+- Benutzerfreundliche mobile Anwendung mit React Native
+- Integration mit Web3-Wallets (wie MetaMask) zur Authentifizierung
+- Speicherung der Nachrichten in einem Smart Contract auf der Ethereum-Blockchain
+- Möglichkeit, gesendete und empfangene Nachrichten anzuzeigen
+- Lesebestätigungen für Nachrichten
+
+## 2. Projektbeschreibung und Funktionalität
+
+Der "Dezentraler Messenger" ist eine mobile Anwendung, die auf React Native basiert und es Benutzern ermöglicht, verschlüsselte Nachrichten über die Ethereum-Blockchain auszutauschen. Die Hauptfunktionalitäten umfassen:
+
+### Frontend (React Native App):
+- Wallet-Verbindung: Benutzer können ihre Ethereum-Wallet verbinden, um sich zu authentifizieren
+- Nachrichtenversand: Benutzer können Nachrichten an andere Ethereum-Adressen senden
+- Nachrichtenempfang: Anzeige empfangener Nachrichten in chronologischer Reihenfolge
+- Benutzeroberfläche: Einfache und intuitive UI mit Eingabefeldern für Empfängeradresse und Nachrichteninhalt
+
+### Backend (Smart Contract):
+- Messenger-Contract: Ein Solidity-Smart-Contract, der auf der Ethereum-Blockchain läuft
+- Nachrichtenspeicherung: Speichert gesendete und empfangene Nachrichten für jede Adresse
+- Lesebestätigungen: Funktion zum Markieren von Nachrichten als gelesen
+- Events: Emittiert Events für gesendete und gelesene Nachrichten
+
+### Sicherheit:
+- Verschlüsselung: AES-Verschlüsselung für den Nachrichteninhalt
+- Authentifizierung: Wallet-basierte Authentifizierung über Web3-Provider
+
+## 3. Aktueller Status (erreichte Ziele, Todos)
+
+### Erreichte Ziele:
+- Grundlegende React Native App-Struktur implementiert
+- Smart Contract für Nachrichtenspeicherung und -verwaltung entwickelt
+- Integration mit Web3-Provider für Wallet-Verbindung
+- Grundlegende Benutzeroberfläche mit Nachrichtenliste und Eingabeformular
+- Verschlüsselungsdienst für sichere Kommunikation
+- Deployment-Skripte für lokale Testumgebung und Testnetzwerke
+
+### Todos:
+- Vollständige Implementierung der End-to-End-Verschlüsselung (derzeit nur grundlegende AES-Verschlüsselung)
+- Verbesserung der Benutzeroberfläche und Benutzererfahrung
+- Implementierung von Profilmanagement für Benutzer
+- Hinzufügen von Gruppenchat-Funktionalität
+- Implementierung von Push-Benachrichtigungen für neue Nachrichten
+- Vollständige Testabdeckung (Unit-Tests sind unvollständig)
+- Optimierung der Gas-Kosten für Smart Contract-Interaktionen
+- Deployment auf Mainnet und App-Stores
+- Implementierung von Datenschutzfunktionen wie selbstzerstörende Nachrichten
+
+## 4. Gesamtfortschritt des Projekts in Prozent
+
+65

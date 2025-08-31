@@ -1,0 +1,16 @@
+rootProject.name = 'DecentralizedMessenger'
+
+apply from: file("../node_modules/@react-native-community/cli-platform-android/native_modules.gradle"); 
+applyNativeModulesSettingsGradle(settings)
+include ':app'
+
+// Add this line to include the Gradle plugin directly
+include ':react-native-gradle-plugin'
+project(':react-native-gradle-plugin').projectDir = new File(['node_modules', '@react-native', 'gradle-plugin'].join(File.separator))
+
+
+
+
+
+
+
